@@ -1,5 +1,9 @@
 import { createApp } from 'vue'
 import './style.css'
 import App from './App.vue'
+import router from './router' // <-- Pastikan ini ada
 
-createApp(App).mount('#app')
+const app = createApp(App)
+
+app.use(router) // <-- Pastikan ini ada SEBELUM mount
+app.mount('#app')

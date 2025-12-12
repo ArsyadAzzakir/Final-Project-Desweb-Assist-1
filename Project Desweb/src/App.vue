@@ -1,15 +1,10 @@
 <script setup>
 import Navbar from './components/Navbar.vue'
-import Hero from './components/Hero.vue'
-import About from './components/About.vue'
-import Services from './components/Services.vue' 
 </script>
 
 <template>
   <div class="bg-[#F3E5D0] min-h-screen">
     <Navbar />
-    <Hero />
-    <About />
-    <Services />
+    <router-view /> 
   </div>
 </template>
